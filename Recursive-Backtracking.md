@@ -1,0 +1,2 @@
+Since trees are a new data structure to me, I had to learn more about them and how to access the elements in them. I used the websites: https://brilliant.org/wiki/recursive-backtracking/ and https://leetcode.com/problems/symmetric-tree/description/ to help. I then tried a practice problem to make sure I got it all down. 
+![Screenshot 2024-05-17 090708](https://github.com/Homestead-High-School/personal-project-MoLubbad1/assets/153015330/a82a992a-8830-4cc9-afa0-f44cbd0653c0)
